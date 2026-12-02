@@ -1,0 +1,32 @@
+export const HERO_BANNERS = [
+  {
+    id: 'banner-1',
+    title: 'Big Electronics Sale',
+    subtitle: 'Up to 60% Off on Laptops, Audio & Cameras',
+    tag: 'No Cost EMI | Exchange Offers',
+    cta: 'Shop Electronics',
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1600&q=80',
+    accentBg: 'from-[#0D2C54]/90 via-[#1B498A]/75 to-transparent',
+  },
+  {
+    id: 'banner-2',
+    title: 'Flagship 5G Smartphones',
+    subtitle: 'iPhone 15, Galaxy S24 & OnePlus 12 starting ₹24,999*',
+    tag: 'Extra ₹4,000 Instant Bank Discount',
+    cta: 'Explore Mobiles',
+    category: 'Mobiles',
+    image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&q=80',
+    accentBg: 'from-[#172337]/90 via-[#2874F0]/70 to-transparent',
+  },
+  {
+    id: 'banner-3',
+    title: 'End of Season Fashion',
+    subtitle: 'Min. 50% Off on Nike, Puma, Allen Solly & More',
+    tag: 'Buy 2 Get Extra 10% Off',
+    cta: 'Shop Fashion',
+    category: 'Fashion',
+    image: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=80',
+    accentBg: 'from-[#2A1B3D]/90 via-[#44318D]/70 to-transparent',
+  },
+];

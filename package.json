@@ -1,0 +1,30 @@
+{
+  "name": "flipkart-server",
+  "version": "1.0.0",
+  "description": "Flipkart Clone Express + Prisma SQLite API",
+  "main": "server.js",
+  "scripts": {
+    "build": "npx prisma generate && npx prisma migrate deploy",
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js",
+    "db:push": "npx prisma db push"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "bcryptjs": "^3.0.2",
+    "cloudinary": "^2.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.5.0",
+    "multer-storage-cloudinary": "^4.0.0",
+    "razorpay": "^2.9.8"
+  },
+  "devDependencies": {
+    "prisma": "^6.19.3"
+  }
+}

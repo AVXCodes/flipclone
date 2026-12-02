@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Roboto', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #F1F3F6;
+    color: #212121;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* Custom utility for hiding scrollbars in horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Sharp Flipkart-authentic range slider */
+input[type='range'].fk-range {
+  accent-color: #2874F0;
+}
